@@ -22,4 +22,4 @@ Two minimal, independent setups for running mobile app tests on real devices in 
 
 ## Using your own app
 
-Both setups point at an uploaded app id (`bs://...`). Upload yours in App Automate, then replace the id in `appium-pytest/browserstack.yml` (`app`) or `wdio/wdio.conf.js` (`appium:app`), and update the locators in the test.
+Download the sample app from the [v2.0.0 release](https://github.com/BrowserStackCE/AppAutomate-Onboarding/releases/download/v2.0.0/BStack-Bank-V2.0.0.apk), then replace the `/path/to/BStack-Bank.apk` placeholder with the APK's path on your machine in `appium-pytest/browserstack.yml` (`app`) or `wdio/wdio.conf.js` (`appium:app`). The BrowserStack SDK uploads the file on each run. To test your own app, point the same setting at its APK and update the locators in the test.

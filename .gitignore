@@ -5,3 +5,7 @@ __pycache__/
 log/
 logs/
 browserstack_sdk_logs/
+
+**/package-lock.json
+app/
+*.apk

@@ -15,7 +15,7 @@ wdio/
 
 - Node.js 18 or newer (20 tested) and npm
 - A BrowserStack account: username and access key from [Account settings](https://www.browserstack.com/accounts/profile/details)
-- An uploaded app (`bs://...` id) set in `wdio.conf.js`
+- The app: download [BStack-Bank.apk](https://github.com/BrowserStackCE/AppAutomate-Onboarding/releases/download/v2.0.0/BStack-Bank-V2.0.0.apk), then set `appium:app` in `wdio.conf.js` to its path on your machine (replace the `/path/to/BStack-Bank.apk` placeholder)
 
 ## Setup on macOS / Linux
 
@@ -65,7 +65,7 @@ Edit `wdio.conf.js`:
 
 | Key | Purpose |
 | --- | --- |
-| `appium:app` | The uploaded app, `bs://<app-id>` |
+| `appium:app` | Path to the downloaded APK. Replace the `/path/to/BStack-Bank.apk` placeholder with your local path; the BrowserStack service uploads the file for you |
 | `capabilities` | Devices and OS versions. Runs on 5: Samsung Galaxy S23 (13.0), Samsung Galaxy S26 (16.0), Google Pixel 11 (17.0), Google Pixel 10 (16.0), Samsung Galaxy S25 (17.0) |
 | `maxInstances` | Parallel sessions (5 so all devices run together) |
 | `bstack:options.appProfiling` | Collects CPU, memory and battery data for each session |
