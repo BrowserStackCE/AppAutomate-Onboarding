@@ -1,0 +1,29 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+app: bs://53a4a6c1846d86594930929e464ba964e1b8c9aa
+projectName: AppAutomate Onboarding
+buildName: Onboarding Build
+buildIdentifier: '#${BUILD_NUMBER}'
+platforms:
+  - deviceName: Samsung Galaxy S23
+    osVersion: 13.0
+    platformName: android
+  - deviceName: Samsung Galaxy S26
+    osVersion: 16.0
+    platformName: android
+  - deviceName: Google Pixel 11
+    osVersion: 17.0
+    platformName: android
+  - deviceName: Google Pixel 10
+    osVersion: 16.0
+    platformName: android
+  - deviceName: Samsung Galaxy S25
+    osVersion: 17.0
+    platformName: android
+parallelsPerPlatform: 1
+appProfiling: true
+selfHeal: true
+networkLogs: true
+testObservability: true
+interactiveDebugging: true
+browserstackAutomation: true

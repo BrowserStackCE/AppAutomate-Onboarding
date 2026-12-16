@@ -1,0 +1,3 @@
+browserstack-sdk
+pytest
+Appium-Python-Client
