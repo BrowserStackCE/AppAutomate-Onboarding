@@ -20,6 +20,7 @@ export const config = {
     'bstack:options': {
       projectName: 'AppAutomate Onboarding',
       buildName: 'Onboarding Build',
+      appiumVersion: '2.19.0',
       appProfiling: true,
       selfHeal: true,
       networkLogs: true,
@@ -30,6 +31,7 @@ export const config = {
     [
       'browserstack',
       {
+        browserstackLocal: true,
         testObservability: true,
         testObservabilityOptions: {
           projectName: 'AppAutomate Onboarding',

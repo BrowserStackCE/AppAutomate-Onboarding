@@ -82,6 +82,8 @@ Edit `browserstack.yml`:
 | `app` | Path to the downloaded APK. Replace the `/path/to/BStack-Bank-V2.0.0.apk` placeholder with your local path; the SDK uploads the file for you |
 | `platforms` | Devices and OS versions. Runs on 5: Samsung Galaxy S23 (13.0), Samsung Galaxy S26 (16.0), Google Pixel 11 (17.0), Google Pixel 10 (16.0), Samsung Galaxy S25 (17.0) |
 | `parallelsPerPlatform` | Parallel sessions per device |
+| `appiumVersion` | Pins Appium 2.19.0, which becomes BrowserStack's default on December 22, 2026 (the default is 1.x until then), so tests behave the same before and after |
+| `browserstackLocal` | Starts BrowserStack Local so sessions can reach resources on your machine or network; set to `false` if you don't need it |
 | `appProfiling` | Collects CPU, memory and battery data for each session |
 | `networkLogs` | Captures the app's network traffic for each session |
 | `selfHeal` | Lets BrowserStack recover a test when a locator no longer matches |
