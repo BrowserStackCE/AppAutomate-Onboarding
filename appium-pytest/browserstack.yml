@@ -1,6 +1,6 @@
 userName: ${BROWSERSTACK_USERNAME}
 accessKey: ${BROWSERSTACK_ACCESS_KEY}
-app: bs://53a4a6c1846d86594930929e464ba964e1b8c9aa
+app: /path/to/BStack-Bank.apk
 projectName: AppAutomate Onboarding
 buildName: Onboarding Build
 buildIdentifier: '#${BUILD_NUMBER}'

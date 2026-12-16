@@ -15,7 +15,7 @@ appium-pytest/
 
 - Python 3.9+ (3.12 tested)
 - A BrowserStack account: username and access key from [Account settings](https://www.browserstack.com/accounts/profile/details)
-- An uploaded app (`bs://...` id) set in `browserstack.yml`
+- The app: download [BStack-Bank.apk](https://github.com/BrowserStackCE/AppAutomate-Onboarding/releases/download/v2.0.0/BStack-Bank-V2.0.0.apk), then set `app` in `browserstack.yml` to its path on your machine (replace the `/path/to/BStack-Bank.apk` placeholder)
 
 ## Setup on macOS / Linux
 
@@ -79,7 +79,7 @@ Edit `browserstack.yml`:
 
 | Key | Purpose |
 | --- | --- |
-| `app` | The uploaded app, `bs://<app-id>` |
+| `app` | Path to the downloaded APK. Replace the `/path/to/BStack-Bank-V2.0.0.apk` placeholder with your local path; the SDK uploads the file for you |
 | `platforms` | Devices and OS versions. Runs on 5: Samsung Galaxy S23 (13.0), Samsung Galaxy S26 (16.0), Google Pixel 11 (17.0), Google Pixel 10 (16.0), Samsung Galaxy S25 (17.0) |
 | `parallelsPerPlatform` | Parallel sessions per device |
 | `appProfiling` | Collects CPU, memory and battery data for each session |

@@ -14,7 +14,7 @@ export const config = {
     platformName: 'android',
     'appium:deviceName': deviceName,
     'appium:platformVersion': platformVersion,
-    'appium:app': 'bs://53a4a6c1846d86594930929e464ba964e1b8c9aa',
+    'appium:app': '/path/to/BStack-Bank.apk',
     'appium:autoGrantPermissions': true,
     'appium:allowInvisibleElements': true,
     'bstack:options': {
