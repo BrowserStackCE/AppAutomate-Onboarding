@@ -21,6 +21,8 @@ platforms:
     osVersion: 17.0
     platformName: android
 parallelsPerPlatform: 1
+appiumVersion: 2.19.0
+browserstackLocal: true
 appProfiling: true
 selfHeal: true
 networkLogs: true
